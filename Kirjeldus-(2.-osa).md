@@ -27,15 +27,15 @@ Klass, mille meetodit Initialize() jooksutatakse ühe korra uue _ConsoleInterfac
 #### Vars
 Klass, kus hoitakse programmi töös kasutatavate erinevate muutujate andmeid. 
 
-#### com.sarec.components
+### com.sarec.components
 
-##### Book
+#### Book
 Raamatu klass, hoiustab raamatu isendiga seotud informatsiooni.
 
-##### ISBN
+#### ISBN
 Väike klass selleks, et uute raamatute info sisestamisel saaks kontrollida ISBN koodi õigsust.
 
-##### Library
+#### Library
 Raamatukogu klass, hoiustab _Book_ tüüpi objekte. Meetod Library.save() salvestab vastava raamatukogu info samanimelisse .csv faili ./libs/ kaustas.
 
 
