@@ -38,6 +38,18 @@ Väike klass selleks, et uute raamatute info sisestamisel saaks kontrollida ISBN
 #### Library
 Raamatukogu klass, hoiustab _Book_ tüüpi objekte. Meetod Library.save() salvestab vastava raamatukogu info samanimelisse .csv faili ./libs/ kaustas.
 
+#### NewLibraryStage
+Klass selleks, et luua aken uue raamatukogu loomiseks. Tõstetud välja MainController.java-st, et tuua sinna selgust juurde.
+
+#### PrimaryButton
+Klass, mis extendib Button-it et seda saaks stiliseerida.
+
+#### SecondaryButton
+Sama eesmärk, mis PrimaryButton-il.
+
+####Operation
+
+
 
 ## Protsess
 Pärast projekti algse versiooni kirjutamist jagasime edasise töö laias laastus kaheks:
