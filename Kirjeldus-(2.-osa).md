@@ -8,7 +8,7 @@ Programm võimaldab luua ja hallata isiklikku raamatukogude kataloogi. Programmi
 
 ## Klassid ja paketid
 ### com.sarec
-Vaikepakett, kus hoitakse kõiki programmi tööks olevaid faile
+Vaikepakett, kus hoitakse kõiki programmi tööks olevaid faile.
 
 #### ConsoleInterface
 _Singleton_ klass, mille kaudu kasutaja programmiga suhtleb. Siin paikneb kogu programmi loogika, mis seondub info käitlemisega. Klassi isend salvestab kasutaja sisestatud info ja programmi sulgemisel kirjutab selle failidesse.
@@ -49,7 +49,7 @@ Sama eesmärk, mis PrimaryButton-il.
 Enum, mis hoiab võimalikke ConsoleInterface-i operatisoonitüüpe.
 
 #### Status
-Enum, mis hoiab võimalikke Book-objekti staatuseid
+Enum, mis hoiab võimalikke Book-objekti staatuseid.
 
 ### com.sarec.controllers
 #### UpdateBookController
@@ -68,6 +68,9 @@ Pakett sisaldab faile, et kasutajale nähtav osa ilus välja näeks.
 Pärast projekti 1. osa valmimist jaotus töö laias laastus kaheks:
 1. Suurema funktsionaalsuse lisamine (Back-end) ja mõnede iluvigade parandamine (Sander)
 2. Väljanägemise kujundamine FXML-ga (Front-end) ja vajalikud klassid, et kood töötaks (René)
+
+Funktsionaalsuse jaoks oli juba varasemalt loodud meetodid, mida pidi modifitseerima ja teistes kohtades kasutama erinevate ActionEventidega. 
+Algse visiooni väljanägemisest joonistas René keskkonnas Figma.
 
 Kui mõlema osapoole tööd said valmis oma harudes, _merge_-sime harud ja tegime väikseid muudatusi edaspidi _master_ harusse. Suhtlesime teineteisega jooksvalt, kui tekkis uusi ideid ja probleeme koodiga, ning kohati ka jagasime tööülesandeid kordamööda.
 
