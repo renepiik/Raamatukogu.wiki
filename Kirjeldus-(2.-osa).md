@@ -7,7 +7,6 @@ Autorid: René Piik ja Sander Roosalu
 Programm võimaldab luua ja hallata isiklikku raamatukogude kataloogi. Programmi mõte on selle lihtsuses: raamatute nägemiseks, lisamiseks ja muutmiseks pole tarvis internetiühendust ega kasutada suuri ja keerulisi kasutajaliideseid. Programm on pigem väike (<500kB; on disk <1MB) ja kiire.
 
 ## Klassid ja paketid
-
 ### com.sarec
 Vaikepakett, kus hoitakse kõiki programmi tööks olevaid faile
 
@@ -28,7 +27,6 @@ Klass, mille meetodit Initialize() jooksutatakse ühe korra uue _ConsoleInterfac
 Klass, kus hoitakse programmi töös kasutatavate erinevate muutujate andmeid. 
 
 ### com.sarec.components
-
 #### Book
 Raamatu klass, hoiustab raamatu isendiga seotud informatsiooni.
 
@@ -47,7 +45,14 @@ Klass, mis extendib Button-it et seda saaks stiliseerida.
 #### SecondaryButton
 Sama eesmärk, mis PrimaryButton-il.
 
-####Operation
+#### OperationType
+Enum, mis hoiab võimalikke ConsoleInterface-i operatisoonitüüpe.
+
+#### Status
+Enum, mis hoiab võimalikke Book-objekti staatuseid
+
+### com.sarec.controllers
+
 
 
 
