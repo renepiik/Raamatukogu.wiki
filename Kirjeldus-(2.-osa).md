@@ -1,24 +1,22 @@
-# Projekt Raamatukogu
-## Projekt Raamatukogu
-### Projekt Raamatukogu
-#### Projekt Raamatukogu
-##### Projekt Raamatukogu
-###### Projekt Raamatukogu
-####### Projekt Raamatukogu
+# Projekt Raamatukogu (with GUI)
 
 Autorid: René Piik ja Sander Roosalu
 
 ## Kirjeldus
 
-Programm võimaldab luua ja hallata isiklikku raamatukogude kataloogi. Programmi mõte on selle lihtsuses: raamatute nägemiseks, lisamiseks ja muutmiseks pole tarvis internetiühendust ega kasutada suuri ja keerulisi kasutajaliideseid. Programm on väike (alla 25kB) ja kiire.
+Programm võimaldab luua ja hallata isiklikku raamatukogude kataloogi. Programmi mõte on selle lihtsuses: raamatute nägemiseks, lisamiseks ja muutmiseks pole tarvis internetiühendust ega kasutada suuri ja keerulisi kasutajaliideseid. Programm on pigem väike (>500kB; on disk > 1MB) ja kiire.
 
 ## Klassid
 
-### Main
-Siin luuakse klassi ConsoleInterface isend, mille kaudu suhtleb kasutaja programmiga. Samuti toimub main() meetodis kasutaja sisendi lugemine ja tõlgendamine.
-
 ### ConsoleInterface
 _Singleton_ klass, mille kaudu kasutaja programmiga suhtleb. Siin paikneb kogu programmi loogika, mis seondub info käitlemisega. Klassi isend salvestab kasutaja sisestatud info ja programmi sulgemisel kirjutab selle failidesse.
+
+### Console
+Jäänud klass projekti 1. osast. 2. osas sellega ei tegeleta, aga on jäänud.
+Meetodis toimus kasutaja sisendi lugemine ja tõlgendamine.
+
+### Main
+Siin luuakse klassi ConsoleInterface isend, mille kaudu suhtleb kasutaja programmiga. 
 
 ### Startup
 Klass, mille meetodit Initialize() jooksutatakse ühe korra uue _ConsoleInterface_ tüüpi objekti loomisel. Tagastab ./libs/ kausta salvestatud raamatukogude info.
@@ -47,7 +45,7 @@ Kirjutas programmi algse versiooni jaoks klassid ISBN, _Library_ ja _Book_. Impl
 Kirjutas klassi _Startup_, ühtlustas keeleliselt kasutajaga suhtlemise, implementeeris andmete salvestamise ja lugemise .csv formaadis.
 
 ## Mured
-Projekti tegemisel tuli ise otsida infot selle kohta, kuidas andmeid salvestada ja hiljem normalsel kujul sisselugeda. Kasuks tuli ka _enum_ kasutamine ja _singleton_ tüüpi klassi kasutamine, millest polnud loengutes eriti palju juttu.
+Programm töötab hetkel Windowsi peal, töökindlus teistel operatisoonisüsteemidel ei ole teada ja oleks vaja Testida.
 
 ## Hinnang
 Tööga saime hästi hakkama, ühtegi ületamatut muret ei tekkinud. Tulevikus saaks kindlasti kirjutada juurde graafilise liidese. Samuti tuleks mõelda pisut, kuidas teha raamatute (raamatukogude) lisamist ja andmete muutmist kasutajale mugavamaks.
