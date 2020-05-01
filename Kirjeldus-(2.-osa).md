@@ -1,4 +1,4 @@
-# Projekt Raamatukogu (with GUI)
+# Projekt Raamatukogu (now with GUI)
 
 Autorid: René Piik ja Sander Roosalu
 
@@ -52,29 +52,33 @@ Enum, mis hoiab võimalikke ConsoleInterface-i operatisoonitüüpe.
 Enum, mis hoiab võimalikke Book-objekti staatuseid
 
 ### com.sarec.controllers
+#### UpdateBookController
+Klass, mis tegeleb raamatu uuendamise aknaga. Loodud, et MainController.java-sse selgust tuua.
+
+#### MainController
+Programmi liha.
+Klass, mis sisaldab MainController constructorit ning suur hulk meetodeid, mis loovad erinevaid aknaid ja töötlevad akendes olevat informatsiooni.
+
+### com.sarec.resources
+Pakett sisaldab faile, et kasutajale nähtav osa ilus välja näeks.
 
 
 
+## Protsess ja panus
+Pärast projekti 1. osa valmimist jaotus töö laias laastus kaheks:
+1. Suurema funktsionaalsuse lisamine (Back-end) ja mõnede iluvigade parandamine (Sander)
+2. Väljanägemise kujundamine FXML-ga (Front-end) ja vajalikud klassid, et kood töötaks (René)
 
-## Protsess
-Pärast projekti algse versiooni kirjutamist jagasime edasise töö laias laastus kaheks:
-1. Andmete lugemine/kirjutamine (Sander)
-2. Kasutajaga terminalis suhtlemine (René)
+Kui mõlema osapoole tööd said valmis oma harudes, _merge_-sime harud ja tegime väikseid muudatusi edaspidi _master_ harusse. Suhtlesime teineteisega jooksvalt, kui tekkis uusi ideid ja probleeme koodiga, ning kohati ka jagasime tööülesandeid kordamööda.
 
-Kui mõlemad tööd said valmis, _merge_-sime harud ja tegime väikseid muudatusi edaspidi _master_ harusse. Suhtlesime teineteisega jooksvalt, kui tekkis uusi ideid ja probleeme koodiga, ning jagasime tööülesandeid kordamööda.
-
-## Panus
-### René
-Kirjutas programmi algse versiooni jaoks klassid ISBN, _Library_ ja _Book_. Implementeeris kasutajaga suhtlemise klassi _ConsoleInterface_ abil.
-
-### Sander
-Kirjutas klassi _Startup_, ühtlustas keeleliselt kasutajaga suhtlemise, implementeeris andmete salvestamise ja lugemise .csv formaadis.
 
 ## Mured
-Programm töötab hetkel Windowsi peal, töökindlus teistel operatisoonisüsteemidel ei ole teada ja oleks vaja Testida.
+Programm töötab hetkel Windowsi peal, töökindlus teistel operatisoonisüsteemidel ei ole teada ja oleks vaja testida.
+
 
 ## Hinnang
-Tööga saime hästi hakkama, ühtegi ületamatut muret ei tekkinud. Tulevikus saaks kindlasti kirjutada juurde graafilise liidese. Samuti tuleks mõelda pisut, kuidas teha raamatute (raamatukogude) lisamist ja andmete muutmist kasutajale mugavamaks.
+Tööga saime hästi hakkama, ühtegi ületamatut muret ei tekkinud. Programmil on võimalus veel rohkem funktsionaalsust juurde lisada, kuna see ei oleks keeruline.
+
 
 ## Testimine
-Testimine toimus jooksvalt. Uute meetodite kirjutamisel testisime, kuidas need eri sorti sisendite puhul käituvad ja kas soovitud funktsionaalsus on tagatud. Pärast uue koodi kirjutamist lugesime ja testisime ka teineteise koodi.
+Testimine toimus jooksvalt. Uute meetodite kirjutamisel testisime, kuidas need eri sorti sisendite puhul käituvad ja kas soovitud funktsionaalsus on tagatud. Pärast uue koodi kirjutamist lugesime ja testisime ka teineteise koodi. Viimase kogu projekti funktsionaalsuse testimise tegi läbi Sander.
