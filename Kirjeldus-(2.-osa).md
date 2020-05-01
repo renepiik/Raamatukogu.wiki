@@ -4,31 +4,40 @@ Autorid: René Piik ja Sander Roosalu
 
 ## Kirjeldus
 
-Programm võimaldab luua ja hallata isiklikku raamatukogude kataloogi. Programmi mõte on selle lihtsuses: raamatute nägemiseks, lisamiseks ja muutmiseks pole tarvis internetiühendust ega kasutada suuri ja keerulisi kasutajaliideseid. Programm on pigem väike (>500kB; on disk > 1MB) ja kiire.
+Programm võimaldab luua ja hallata isiklikku raamatukogude kataloogi. Programmi mõte on selle lihtsuses: raamatute nägemiseks, lisamiseks ja muutmiseks pole tarvis internetiühendust ega kasutada suuri ja keerulisi kasutajaliideseid. Programm on pigem väike (<500kB; on disk <1MB) ja kiire.
 
-## Klassid
+## Klassid ja paketid
 
-### ConsoleInterface
+### com.sarec
+Vaikepakett, kus hoitakse kõiki programmi tööks olevaid faile
+
+#### ConsoleInterface
 _Singleton_ klass, mille kaudu kasutaja programmiga suhtleb. Siin paikneb kogu programmi loogika, mis seondub info käitlemisega. Klassi isend salvestab kasutaja sisestatud info ja programmi sulgemisel kirjutab selle failidesse.
 
-### Console
+#### Console
 Jäänud klass projekti 1. osast. 2. osas sellega ei tegeleta, aga on jäänud.
 Meetodis toimus kasutaja sisendi lugemine ja tõlgendamine.
 
-### Main
+#### Main
 Siin luuakse klassi ConsoleInterface isend, mille kaudu suhtleb kasutaja programmiga. 
 
-### Startup
-Klass, mille meetodit Initialize() jooksutatakse ühe korra uue _ConsoleInterface_ tüüpi objekti loomisel. Tagastab ./libs/ kausta salvestatud raamatukogude info.
+#### Startup
+Klass, mille meetodit Initialize() jooksutatakse ühe korra uue _ConsoleInterface_ tüüpi objekti loomisel. Tagastab ./libs kausta salvestatud raamatukogude info.
 
-### Library
-Raamatukogu klass, hoiustab _Book_ tüüpi objekte. Meetod Library.save() salvestab vastava raamatukogu info samanimelisse .csv faili ./libs/ kaustas.
+#### Vars
+Klass, kus hoitakse programmi töös kasutatavate erinevate muutujate andmeid. 
 
-### Book
+#### com.sarec.components
+
+##### Book
 Raamatu klass, hoiustab raamatu isendiga seotud informatsiooni.
 
-### ISBN
+##### ISBN
 Väike klass selleks, et uute raamatute info sisestamisel saaks kontrollida ISBN koodi õigsust.
+
+##### Library
+Raamatukogu klass, hoiustab _Book_ tüüpi objekte. Meetod Library.save() salvestab vastava raamatukogu info samanimelisse .csv faili ./libs/ kaustas.
+
 
 ## Protsess
 Pärast projekti algse versiooni kirjutamist jagasime edasise töö laias laastus kaheks:
